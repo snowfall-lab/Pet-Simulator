@@ -1,9 +1,9 @@
 
 public abstract class Pet {
     private String name;
-    private int hunger;  // 0 = full, 100 = starving
-    private int energy;  // 0 = exhausted, 100 = full of energy
-    private int mood;    // 0 = sad, 100 = very happy
+    private int hunger;  
+    private int energy; 
+    private int mood;   
 
     public Pet(String name) {
         this.name = name;
