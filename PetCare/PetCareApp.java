@@ -89,7 +89,7 @@ public class PetCareApp {
             default: System.out.println("Invalid action."); return;
         }
 
-        // Time passes for ALL pets after each action
+       
         for (Pet p : pets) {
             p.passTime();
         }
@@ -108,7 +108,7 @@ public class PetCareApp {
         }
     }
 
-    // Reads a number safely (no crash if the user types letters)
+    
     private static int readInt(String message) {
         System.out.print(message);
         try {
